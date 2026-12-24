@@ -25,7 +25,7 @@ import static org.mockito.Mockito.when;
 /**
  * U65 – Cấp kết nối CSDL đúng schema của tổ chức; tổ chức không có schema → 404 và trả kết nối về pool (REQ-AUTH-01, cô lập dữ liệu).
  * Mã được kiểm thử: com.nextturn.infrastructure.multitenancy.TenantRoutingDataSource#getConnection (repo NextTurn, branch main, commit c62c6f7).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U65.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U65.
  */
 @DisplayName("U65 - TenantRoutingDataSource.getConnection()")
 class TenantRoutingConnectionUtcTest {

@@ -43,7 +43,7 @@ import static org.mockito.Mockito.when;
 /**
  * U09 – Xóa logic dịch vụ khi không còn lịch hẹn / vé chờ (REQ-SVC-03).
  * Mã được kiểm thử: com.nextturn.service.service.impl.TenantServiceServiceImpl#deleteService (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U09.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U09.
  */
 @DisplayName("U09 - TenantServiceServiceImpl.deleteService(serviceId)")
 class ServiceDeleteUtcTest {

@@ -38,7 +38,7 @@ import static org.mockito.Mockito.when;
 /**
  * U35 – Kiểm tra điều kiện cấp vé vãng lai: SĐT 10 chữ số, chống trùng vé, ca trực đang mở và năng lực ca (REQ-CHECK-IN-02).
  * Mã được kiểm thử: com.nextturn.service.ticket.impl.TenantTicketValidatorImpl#validateWalkInEligibility (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U35.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U35.
  */
 @DisplayName("U35 - TenantTicketValidatorImpl.validateWalkInEligibility(service, customerPhone, today)")
 class CheckInWalkInEligibilityUtcTest {

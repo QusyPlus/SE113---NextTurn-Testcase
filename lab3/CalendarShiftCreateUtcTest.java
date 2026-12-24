@@ -72,7 +72,7 @@ import static org.mockito.Mockito.when;
 /**
  * U14 – Tạo ca trực (một ngày hoặc lặp lại) và kích hoạt sinh khung giờ (REQ-CAL-01).
  * Mã được kiểm thử: com.nextturn.service.calendar.impl.TenantCalendarServiceImpl#createShifts (repo NextTurn, branch main, commit 01ea0f6; cập nhật cho commit 5a9c615: chỉ nhân viên SPECIALIST được phân ca – CAL_020, thêm UTCID27–28).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U14.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U14.
  */
 @DisplayName("U14 - TenantCalendarServiceImpl.createShifts(request)")
 class CalendarShiftCreateUtcTest {

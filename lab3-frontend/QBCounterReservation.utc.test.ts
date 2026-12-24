@@ -2,7 +2,7 @@
  * U83 – Giữ chỗ chuyên viên cho lịch hẹn sắp đến và vé hẹn đang xử lý (REQ-QC-02, REQ-CHECK-IN-01).
  * Mã được kiểm thử: src/features/counter/counter-appointment-reservation.ts#evaluateCounterReservations
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U83.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U83.
  * Hàm thuần; thời điểm hiện tại truyền qua nowMs. Cửa sổ giữ chỗ: [giờ hẹn − max(15, T + 1) phút, giờ hẹn + 10 phút).
  */
 import {

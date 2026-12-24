@@ -53,7 +53,7 @@ import static org.mockito.Mockito.when;
 /**
  * U57 – Xuất báo cáo vận hành (danh sách vé, thời gian chờ / phục vụ, đánh giá) ra tệp CSV hoặc XLSX theo bộ lọc (REQ-DASHBOARD-04).
  * Mã được kiểm thử: com.nextturn.service.dashboard.impl.DashboardExportServiceImpl#exportOperationalReport (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U57.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U57.
  */
 @DisplayName("U57 - DashboardExportServiceImpl.exportOperationalReport(format, preset, fromDate, toDate, serviceId, staffId)")
 class DashboardExportUtcTest {

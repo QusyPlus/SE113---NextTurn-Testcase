@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U01 – Khởi tạo tổ chức mới, organization + admin Keycloak, CSDL riêng và bù trừ khi lỗi (REQ-TNT-01).
  * Mã được kiểm thử: com.nextturn.service.tenant.impl.TenantProvisioningServiceImpl#createTenant (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U01.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U01.
  */
 @DisplayName("U01 - TenantProvisioningServiceImpl.createTenant(request)")
 class TenantProvisionCreateUtcTest {

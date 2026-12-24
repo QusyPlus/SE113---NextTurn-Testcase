@@ -3,7 +3,7 @@
  * U84 – BFF chuyển trạng thái vé tại quầy: gọi lại, tiếp nhận, hoàn thành, vắng mặt (REQ-QC-02, 03, 04).
  * Mã được kiểm thử: src/lib/bff/counter-queue-routes.ts#handleTicketTransitionRequest
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U84.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U84.
  * Cookie phiên giả lập qua jest.mock('next/headers'); backend giả lập qua jest.spyOn(global.fetch).
  */
 import {

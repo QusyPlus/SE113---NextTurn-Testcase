@@ -4,7 +4,7 @@
  * Mã được kiểm thử: src/app/api/tenant/services/route.ts#POST, kèm createServiceSchema
  * (src/features/tenant-admin/services/service-catalog.schema.ts).
  * Repo NextTurn frontend, branch main, commit 1c7035c.
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U79.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U79.
  */
 import { POST } from '@/app/api/tenant/services/route';
 

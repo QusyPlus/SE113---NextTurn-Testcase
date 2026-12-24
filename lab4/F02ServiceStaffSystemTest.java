@@ -30,7 +30,7 @@ import static org.mockito.Mockito.when;
 /**
  * Lab 4 – Thực thi test hộp đen F02 Dịch vụ và nhân viên (REQ-SVC-01 … 04, REQ-STAFF-01 … 03) ở mức API trên hệ thống thật.
  * Repo NextTurn (backend), branch main, commit 5a9c615; MySQL 8.4 + Valkey 8.0 (Testcontainers), Keycloak giả lập.
- * Nguồn ca kiểm thử: "NextTurn - BlackBoxTest.xlsx", sheet F02. Mỗi phương thức ứng với một ca F02-xxx.
+ * Nguồn ca kiểm thử: "01_NextTurn_BlackBoxTest.xlsx", sheet F02. Mỗi phương thức ứng với một ca F02-xxx.
  */
 @DisplayName("F02 - Dịch vụ và nhân viên (System Test, mức API)")
 class F02ServiceStaffSystemTest extends Lab4SystemTestSupport {

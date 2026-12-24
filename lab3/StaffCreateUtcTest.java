@@ -52,7 +52,7 @@ import static org.mockito.Mockito.when;
 /**
  * U10 – Tạo hồ sơ nhân viên và tài khoản đăng nhập Keycloak (REQ-STAFF-01).
  * Mã được kiểm thử: com.nextturn.service.staff.impl.TenantStaffServiceImpl#createStaff (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U10.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U10.
  */
 @DisplayName("U10 - TenantStaffServiceImpl.createStaff(request)")
 class StaffCreateUtcTest {

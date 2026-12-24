@@ -52,7 +52,7 @@ import static org.mockito.Mockito.doThrow;
 /**
  * U54 – Tổng hợp thẻ chỉ số KPI vận hành trong ngày của cơ sở (cache Valkey, tỷ lệ vắng mặt / hủy, mức cảnh báo màu) (REQ-DASHBOARD-01).
  * Mã được kiểm thử: com.nextturn.service.dashboard.impl.TenantDashboardServiceImpl#getOverview (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U54.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U54.
  */
 @DisplayName("U54 - TenantDashboardServiceImpl.getOverview()")
 class DashboardOverviewUtcTest {

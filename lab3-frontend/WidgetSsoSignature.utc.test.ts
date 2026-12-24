@@ -4,7 +4,7 @@
  * U67 – Kiểm tra yêu cầu kế thừa định danh từ trang web doanh nghiệp: chữ ký HMAC, tên miền, mốc thời gian (REQ-AUTH-08).
  * Mã được kiểm thử: src/lib/widget/widget-signature.ts#verifyWidgetSsoRequestPayload
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U67.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U67.
  */
 import { createHmac } from 'node:crypto';
 

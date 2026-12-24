@@ -49,7 +49,7 @@ import static org.mockito.Mockito.when;
  * U40 – Tự động hoàn tất vé SERVING quá 1,5 × Tstandard (Auto-complete Safety Net) (REQ-QC-03).
  * Mã được kiểm thử: com.nextturn.service.queue.impl.TenantQueueCallingServiceImpl#autoCompleteOverdueTickets
  * (kèm hàm riêng isOverdueForAutoComplete) (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U40.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U40.
  */
 @DisplayName("U40 - TenantQueueCallingServiceImpl.autoCompleteOverdueTickets()")
 class QueueCallingAutoCompleteUtcTest {

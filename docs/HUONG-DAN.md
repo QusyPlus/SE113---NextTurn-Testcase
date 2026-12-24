@@ -2,9 +2,9 @@
 
 ## 1. Bộ test này làm gì?
 
-Mỗi hàm được kiểm thử có một bảng Unit Test Case (UTCID01, UTCID02, …) thiết kế bằng kỹ thuật hộp trắng (CFG, độ phức tạp V(G), tập đường độc lập) kết hợp phân hoạch tương đương và giá trị biên. Mỗi UTC được viết thành đúng một phương thức `@Test` để máy tự chạy và so kết quả. Bảng UTC nằm trong "NextTurn - WhiteBoxTest.xlsx": mỗi module một sheet, mã hàm U01…U59, U65, U66 (backend) và U60–U64, U67, U70–U87 (frontend, sheet "F12 Frontend", "FE Khách hàng", "FE Quản trị", "FE Quầy - Báo cáo").
+Mỗi hàm được kiểm thử có một bảng Unit Test Case (UTCID01, UTCID02, …) thiết kế bằng kỹ thuật hộp trắng (CFG, độ phức tạp V(G), tập đường độc lập) kết hợp phân hoạch tương đương và giá trị biên. Mỗi UTC được viết thành đúng một phương thức `@Test` để máy tự chạy và so kết quả. Bảng UTC nằm trong "02_NextTurn_WhiteBoxTest.xlsx": mỗi module một sheet, mã hàm U01…U59, U65, U66 (backend) và U60–U64, U67, U70–U87 (frontend, sheet "F12 Frontend", "FE Khách hàng", "FE Quản trị", "FE Quầy - Báo cáo").
 
-Lab 4 bổ sung bộ **System Test** (`lab4/`): mỗi ca hộp đen của "NextTurn - BlackBoxTest.xlsx" chạy được ở mức API là một phương thức `@Test` (tên bắt đầu bằng mã ca, ví dụ `f04_028_…` = ca F04-028), chạy trên Spring Boot đầy đủ với MySQL 8.4 và Valkey 8 thật (Testcontainers); Keycloak và gửi thư được giả lập. Ca giao diện chạy bằng Playwright trên frontend thật (`lab4-frontend/`).
+Lab 4 bổ sung bộ **System Test** (`lab4/`): mỗi ca hộp đen của "01_NextTurn_BlackBoxTest.xlsx" chạy được ở mức API là một phương thức `@Test` (tên bắt đầu bằng mã ca, ví dụ `f04_028_…` = ca F04-028), chạy trên Spring Boot đầy đủ với MySQL 8.4 và Valkey 8 thật (Testcontainers); Keycloak và gửi thư được giả lập. Ca giao diện chạy bằng Playwright trên frontend thật (`lab4-frontend/`).
 
 Backend NextTurn viết bằng Java nên bộ test dùng **JUnit 5**, công cụ tương đương NUnit trong Java, cộng **Mockito** để giả lập những thứ bên ngoài như database, Valkey, Keycloak, email. Nhờ vậy test chạy được mà không cần bật server hay database.
 
@@ -219,7 +219,7 @@ Lab 3 backend: **945 test, 30 Failed**. Lab 3 frontend: **413 test, 9 Failed**. 
 | `F12SessionPortal.spec.ts` | 19/21 Passed |
 | `F12TenantEntry.spec.ts` | 16/16 Passed |
 
-**Test Failed ở đây là kết quả đúng của việc kiểm thử:** test viết theo hành vi mong đợi, còn mã nguồn đang sai hoặc khác SRS. Mô tả từng lỗi nằm trong "NextTurn - BugReport.xlsx"; danh sách theo template Lab 4 ở "NextTurn - UnitTestDefectLog.xls" và "NextTurn - SystemTestDefectLog.xls".
+**Test Failed ở đây là kết quả đúng của việc kiểm thử:** test viết theo hành vi mong đợi, còn mã nguồn đang sai hoặc khác SRS. Mô tả từng lỗi nằm trong "04c_NextTurn_BugReport.xlsx"; danh sách theo template Lab 4 ở "04a_NextTurn_UnitTestDefectLog.xls" và "04b_NextTurn_SystemTestDefectLog.xls".
 
 - Ca F07-026 (DF-QC-03) và F05-025 (DF-TKT-02) **không ổn định**: chỉ Fail khi thao tác rơi vào cùng một giây với bước trước (MySQL làm tròn DATETIME).
 - Nếu một test đang xanh bỗng thành đỏ sau khi có commit mới: mã có lỗi hồi quy hoặc thiết kế đã đổi – cần đối chiếu SRS.
@@ -243,7 +243,7 @@ Lab 3 backend: **945 test, 30 Failed**. Lab 3 frontend: **413 test, 9 Failed**. 
 
 1. Bật **Docker Desktop** (Testcontainers tự tải ảnh `mysql:8.4` và Valkey ở lần chạy đầu).
 2. Chạy `.\run-tests.ps1 -Suite lab4` (hoặc `./run-tests.sh --suite lab4`). Mỗi test làm sạch toàn bộ schema trước khi chạy nên mất 15–90 giây; cả bộ khoảng 2–3 giờ. Muốn nhanh gần gấp đôi, thêm `.withCommand("--innodb-flush-log-at-trx-commit=0", "--sync-binlog=0", "--skip-log-bin")` vào `MYSQL_CONTAINER` trong `BaseIntegrationTest` của bản backend dùng để test (đừng commit). Có thể chạy một lớp: chép `lab4/Lab4SystemTestSupport.java` và lớp cần chạy vào `backend/src/test/java/com/nextturn/lab4/` rồi `.\mvnw.cmd test "-Dtest=com.nextturn.lab4.F04*SystemTest"`.
-3. Kết quả từng ca (Pass / Fail, ngày chạy, mã lỗi) đã được ghi vào cột Result / Test date / Note của "NextTurn - BlackBoxTest.xlsx". Ca không tự động được (giao diện chưa có, cần Keycloak / SSO / email thật, cần chờ thời gian thực) để Untested, lý do ghi ở cột Note.
+3. Kết quả từng ca (Pass / Fail, ngày chạy, mã lỗi) đã được ghi vào cột Result / Test date / Note của "01_NextTurn_BlackBoxTest.xlsx". Ca không tự động được (giao diện chưa có, cần Keycloak / SSO / email thật, cần chờ thời gian thực) để Untested, lý do ghi ở cột Note.
 
 ### Frontend (Jest + Playwright)
 

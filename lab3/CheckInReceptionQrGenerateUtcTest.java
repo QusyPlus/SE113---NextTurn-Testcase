@@ -40,7 +40,7 @@ import static org.mockito.Mockito.when;
 /**
  * U37 – Sinh mã QR điểm tiếp đón: token động HMAC xoay vòng 60 giây hoặc token tĩnh để in (REQ-CHECK-IN-03).
  * Mã được kiểm thử: com.nextturn.service.checkin.impl.TenantReceptionQrTokenServiceImpl#generateQrPayload (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U37.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U37.
  */
 @DisplayName("U37 - TenantReceptionQrTokenServiceImpl.generateQrPayload(point, tenantCode)")
 class CheckInReceptionQrGenerateUtcTest {

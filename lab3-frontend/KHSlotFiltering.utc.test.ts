@@ -2,7 +2,7 @@
  * U70 – Lọc khung giờ khách được chọn trên lưới đặt lịch (REQ-APT-01).
  * Mã được kiểm thử: src/features/booking/slot-filtering.ts#filterEligibleTimeSlots
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U70.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U70.
  * Cách chạy: chép vào <frontend>/src/__lab3__/ rồi `npx jest src/__lab3__`.
  */
 import type { TimeSlot } from '@/features/booking/booking.schema';

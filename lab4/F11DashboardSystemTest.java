@@ -64,7 +64,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Lab 4 – Thực thi test case hộp đen F11 "Bảng điều khiển giám sát và phân tích" (REQ-DASHBOARD-01 … 06, UI-04, UI-05)
  * ở mức API trên hệ thống thật: Spring Boot đầy đủ + MySQL 8.4 + Valkey 8 (Testcontainers).
- * Mỗi phương thức ứng với một test case F11-xxx trong "NextTurn - BlackBoxTest.xlsx" (repo NextTurn, branch main, commit 5a9c615).
+ * Mỗi phương thức ứng với một test case F11-xxx trong "01_NextTurn_BlackBoxTest.xlsx" (repo NextTurn, branch main, commit 5a9c615).
  */
 @DisplayName("F11 - Bảng điều khiển giám sát và phân tích (system test mức API)")
 class F11DashboardSystemTest extends BaseIntegrationTest {

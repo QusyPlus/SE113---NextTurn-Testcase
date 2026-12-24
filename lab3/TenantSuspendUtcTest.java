@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U03 – Tạm ngừng tổ chức và khóa toàn bộ tài khoản trên Keycloak (REQ-TNT-03).
  * Mã được kiểm thử: com.nextturn.service.tenant.impl.TenantLifecycleServiceImpl#suspendTenant (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U03.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U03.
  */
 @DisplayName("U03 - TenantLifecycleServiceImpl.suspendTenant(tenant)")
 class TenantSuspendUtcTest {

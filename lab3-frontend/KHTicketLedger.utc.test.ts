@@ -2,7 +2,7 @@
  * U72 – Lưu vé trong ngày trên thiết bị để khách mở lại (REQ-TICKET-04).
  * Mã được kiểm thử: src/lib/ledger/ticket-ledger.ts#recordTicketLedgerEntry
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U72.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U72.
  */
 import { recordTicketLedgerEntry, TICKET_LEDGER_STORAGE_KEY } from '@/lib/ledger/ticket-ledger';
 

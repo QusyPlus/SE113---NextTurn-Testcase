@@ -48,7 +48,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Lab 4 – Thực thi test case hộp đen F05 Hàng đợi và cấp vé điện tử (REQ-TICKET-01 … 04) ở mức API
  * trên hệ thống thật (Spring Boot + MySQL 8.4 + Valkey 8 qua Testcontainers).
- * Mỗi phương thức ứng với một test case trong "NextTurn - BlackBoxTest.xlsx", sheet F05.
+ * Mỗi phương thức ứng với một test case trong "01_NextTurn_BlackBoxTest.xlsx", sheet F05.
  * Dữ liệu nền: cơ sở clinic-alpha, dịch vụ SVC-001 "Khám Nội Tổng Quát" (15 phút, tiền tố A), ca trực 00:00–23:59:59 hôm nay.
  */
 @DisplayName("F05 - Hàng đợi và cấp vé điện tử (System Test)")

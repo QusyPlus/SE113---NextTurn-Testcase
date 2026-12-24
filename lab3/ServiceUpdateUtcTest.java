@@ -43,7 +43,7 @@ import static org.mockito.Mockito.when;
 /**
  * U08 – Chỉnh sửa dịch vụ, thời lượng chuẩn và trạng thái (REQ-SVC-02).
  * Mã được kiểm thử: com.nextturn.service.service.impl.TenantServiceServiceImpl#updateService (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U08.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U08.
  */
 @DisplayName("U08 - TenantServiceServiceImpl.updateService(serviceId, request)")
 class ServiceUpdateUtcTest {

@@ -51,7 +51,7 @@ import static org.mockito.Mockito.when;
  * U51 – Ghi nhận điểm hài lòng (1–5 sao), tiêu chí nhanh và nhận xét theo feedback_token một lần, hạn 24 giờ (REQ-FEEDBACK-01, REQ-FEEDBACK-02).
  * Mã được kiểm thử: com.nextturn.service.feedback.impl.TenantFeedbackServiceImpl#submitFeedback
  * (gồm requireNonBlankToken, resolvePendingCompletedTicket, sanitizeComment) (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U51.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U51.
  */
 @DisplayName("U51 - TenantFeedbackServiceImpl.submitFeedback(feedbackToken, request)")
 class FeedbackSubmitUtcTest {

@@ -3,7 +3,7 @@
  * U71 – BFF giữ chỗ khung giờ tạm thời 10 phút (REQ-APT-02).
  * Mã được kiểm thử: src/app/api/public/[tenantSlug]/slots/[slotId]/hold/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U71.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U71.
  * Backend giả lập bằng jest.spyOn(global.fetch); phiên khách, phiên tiện ích và xác nhận email người nhận được mock.
  */
 import { POST } from '@/app/api/public/[tenantSlug]/slots/[slotId]/hold/route';

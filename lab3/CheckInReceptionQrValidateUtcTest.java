@@ -35,7 +35,7 @@ import static org.mockito.Mockito.when;
 /**
  * U36 – Xác thực token QR điểm tiếp đón (động HMAC 60 giây / tĩnh) và trả về điểm tiếp đón (REQ-CHECK-IN-03).
  * Mã được kiểm thử: com.nextturn.service.checkin.impl.TenantReceptionQrTokenServiceImpl#validateAndResolveToken (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U36.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U36.
  */
 @DisplayName("U36 - TenantReceptionQrTokenServiceImpl.validateAndResolveToken(rawToken)")
 class CheckInReceptionQrValidateUtcTest {

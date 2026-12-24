@@ -46,7 +46,7 @@ import static org.mockito.Mockito.when;
 /**
  * U25 – Hủy lịch hẹn theo hạn chót tự hủy của cơ sở (REQ-APT-04).
  * Mã được kiểm thử: com.nextturn.service.appointment.impl.TenantAppointmentServiceImpl#cancelAppointment (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U25.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U25.
  */
 @DisplayName("U25 - TenantAppointmentServiceImpl.cancelAppointment(appointmentIdentifier, request, authenticatedUserId, isAdminOrStaff)")
 class AppointmentCancelUtcTest {

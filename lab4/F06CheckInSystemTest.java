@@ -51,7 +51,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Lab 4 – Thực thi test case hộp đen F06 Tiếp nhận tại sảnh / check-in (REQ-CHECK-IN-01 … 03) ở mức API
  * trên hệ thống thật (Spring Boot + MySQL 8.4 + Valkey 8 qua Testcontainers).
- * Mỗi phương thức ứng với một test case trong "NextTurn - BlackBoxTest.xlsx", sheet F06.
+ * Mỗi phương thức ứng với một test case trong "01_NextTurn_BlackBoxTest.xlsx", sheet F06.
  * Dữ liệu nền: cơ sở clinic-alpha, dịch vụ SVC-001 "Khám Nội Tổng Quát" (15 phút), ca trực 00:00–23:59:59 hôm nay,
  * quản trị viên cơ sở (TENANT_ADMIN) và nhân viên quầy (COUNTER_STAFF).
  */

@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U06 – Từ chối hồ sơ đăng ký tổ chức kèm lý do (REQ-TNT-06).
  * Mã được kiểm thử: com.nextturn.service.tenant.impl.TenantLifecycleServiceImpl#rejectTenantRegistration (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U06.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U06.
  */
 @DisplayName("U06 - TenantLifecycleServiceImpl.rejectTenantRegistration(tenant, request)")
 class TenantRejectUtcTest {

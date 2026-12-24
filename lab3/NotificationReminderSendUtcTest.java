@@ -47,7 +47,7 @@ import static org.mockito.Mockito.when;
  * U47 – Dựng nội dung theo mẫu và gửi một bản tin nhắc lịch, thử lại tối đa 3 lần (REQ-NOTI-01, REQ-NOTI-04).
  * Mã được kiểm thử: com.nextturn.service.notification.impl.TenantAppointmentReminderServiceImpl#sendMilestoneReminder
  * (hàm private, thực thi qua dispatchUpcomingReminders với đúng 1 cuộc hẹn) (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U47.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U47.
  */
 @DisplayName("U47 - TenantAppointmentReminderServiceImpl.sendMilestoneReminder(apt, tenantName, isOneHour)")
 class NotificationReminderSendUtcTest {

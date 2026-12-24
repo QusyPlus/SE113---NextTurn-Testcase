@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  * U53 – Tính điểm hài lòng trung bình, CSAT (%) = số đánh giá 4–5 sao / M × 100, phân bổ sao và số đánh giá tiêu cực (REQ-FEEDBACK-03).
  * Mã được kiểm thử: com.nextturn.service.feedback.impl.TenantFeedbackAnalyticsServiceImpl#computeSummary (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U53.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U53.
  */
 @DisplayName("U53 - TenantFeedbackAnalyticsServiceImpl.computeSummary(feedbacks)")
 class FeedbackComputeSummaryUtcTest {

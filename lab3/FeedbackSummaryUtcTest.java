@@ -41,7 +41,7 @@ import static org.mockito.Mockito.when;
 /**
  * U52 – Tổng hợp chỉ số hài lòng (điểm trung bình, CSAT, phân bổ sao) theo bộ lọc, có bộ nhớ đệm Valkey (REQ-FEEDBACK-03, REQ-FEEDBACK-04).
  * Mã được kiểm thử: com.nextturn.service.feedback.impl.TenantFeedbackServiceImpl#getFeedbackSummary (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U52.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U52.
  */
 @DisplayName("U52 - TenantFeedbackServiceImpl.getFeedbackSummary(ratingScore, negativeOnly, serviceId, providerId, fromDate, toDate)")
 class FeedbackSummaryUtcTest {

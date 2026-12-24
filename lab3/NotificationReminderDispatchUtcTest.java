@@ -46,7 +46,7 @@ import static org.mockito.Mockito.when;
 /**
  * U46 – Quét và gửi thông báo nhắc lịch hẹn theo mốc 24 giờ / 1 giờ (REQ-NOTI-01).
  * Mã được kiểm thử: com.nextturn.service.notification.impl.TenantAppointmentReminderServiceImpl#dispatchUpcomingReminders (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U46.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U46.
  */
 @DisplayName("U46 - TenantAppointmentReminderServiceImpl.dispatchUpcomingReminders()")
 class NotificationReminderDispatchUtcTest {

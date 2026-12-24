@@ -44,7 +44,7 @@ import static org.mockito.Mockito.when;
  * U55 – Thống kê tỷ lệ hủy lịch và khách vắng mặt theo bộ lọc thời gian / dịch vụ / nhân viên (REQ-DASHBOARD-02).
  * Mã được kiểm thử: com.nextturn.service.dashboard.impl.TenantDashboardServiceImpl#getCancellationAndNoShowAnalytics
  * (kèm DashboardSupport.resolveDateRange, matchesTicketFilters) (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U55.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U55.
  */
 @DisplayName("U55 - TenantDashboardServiceImpl.getCancellationAndNoShowAnalytics(preset, fromDate, toDate, serviceId, staffId)")
 class DashboardCancellationNoShowUtcTest {

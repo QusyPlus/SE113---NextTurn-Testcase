@@ -27,7 +27,7 @@ import static org.mockito.Mockito.when;
 /**
  * U32 – Tính vị trí hàng đợi, số người chờ phía trước, số đang phục vụ và thời gian chờ ước tính (REQ-TICKET-02).
  * Mã được kiểm thử: com.nextturn.service.ticket.impl.TenantTicketQueryServiceImpl#enrichWithQueueMetrics (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U32.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U32.
  */
 @DisplayName("U32 - TenantTicketQueryServiceImpl.enrichWithQueueMetrics(ticket)")
 class TicketQueueMetricsUtcTest {

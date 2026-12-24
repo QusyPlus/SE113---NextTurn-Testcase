@@ -48,7 +48,7 @@ import static org.mockito.Mockito.when;
 /**
  * U26 – Đổi khung giờ lịch hẹn (giải phóng slot cũ, chiếm slot mới trong cùng giao dịch) (REQ-APT-04).
  * Mã được kiểm thử: com.nextturn.service.appointment.impl.TenantAppointmentServiceImpl#rescheduleAppointment (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U26.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U26.
  */
 @DisplayName("U26 - TenantAppointmentServiceImpl.rescheduleAppointment(appointmentIdentifier, request, authenticatedUserId, isAdminOrStaff)")
 class AppointmentRescheduleUtcTest {

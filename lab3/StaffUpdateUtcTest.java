@@ -52,7 +52,7 @@ import static org.mockito.Mockito.when;
 /**
  * U11 – Cập nhật hồ sơ, vai trò, khóa / mở khóa nhân viên (REQ-STAFF-03).
  * Mã được kiểm thử: com.nextturn.service.staff.impl.TenantStaffServiceImpl#updateStaff (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U11.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U11.
  */
 @DisplayName("U11 - TenantStaffServiceImpl.updateStaff(staffId, request)")
 class StaffUpdateUtcTest {

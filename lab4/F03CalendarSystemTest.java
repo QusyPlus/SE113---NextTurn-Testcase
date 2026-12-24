@@ -34,7 +34,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Lab 4 – Thực thi test hộp đen F03 Ca trực và khung giờ (REQ-CAL-01 … REQ-CAL-05) ở mức API trên hệ thống thật.
  * Repo NextTurn (backend), branch main, commit 5a9c615; MySQL 8.4 + Valkey 8.0 (Testcontainers), Keycloak giả lập.
- * Nguồn ca kiểm thử: "NextTurn - BlackBoxTest.xlsx", sheet F03. Mỗi phương thức ứng với một ca F03-xxx.
+ * Nguồn ca kiểm thử: "01_NextTurn_BlackBoxTest.xlsx", sheet F03. Mỗi phương thức ứng với một ca F03-xxx.
  * Ngày D = hôm nay + 3; "Nguyễn Thị Hồng" (SPECIALIST, ACTIVE) phụ trách "Khám tổng quát" (T = 15 phút) và có ca 10:00–14:00 ngày D.
  */
 @DisplayName("F03 - Ca trực và khung giờ (System Test, mức API)")

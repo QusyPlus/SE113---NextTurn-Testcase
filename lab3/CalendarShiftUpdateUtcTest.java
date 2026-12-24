@@ -71,7 +71,7 @@ import static org.mockito.Mockito.when;
 /**
  * U18 – Điều chỉnh / rút ngắn ca trực, chặn khi phần bị cắt có lịch hẹn (REQ-CAL-04).
  * Mã được kiểm thử: com.nextturn.service.calendar.impl.TenantCalendarServiceImpl#updateShift (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U18.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U18.
  */
 @DisplayName("U18 - TenantCalendarServiceImpl.updateShift(shiftId, request)")
 class CalendarShiftUpdateUtcTest {

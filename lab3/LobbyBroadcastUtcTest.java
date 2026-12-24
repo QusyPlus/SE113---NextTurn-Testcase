@@ -46,7 +46,7 @@ import static org.mockito.Mockito.when;
  * U45 – Phát sự kiện gọi số / cập nhật trạng thái lên màn hình sảnh qua SSE (UI-03, REQ-NOTI-03, REQ-TICKET-03).
  * Mã được kiểm thử: com.nextturn.service.queue.impl.TenantLobbySseBroadcasterImpl#broadcastLobbyEvent
  * (kèm buildAnnouncement, toSummaryCard, rolloverWorkDateIfNeeded) (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F08 Màn hình sảnh, bảng U45.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F08 Màn hình sảnh, bảng U45.
  */
 @DisplayName("U45 - TenantLobbySseBroadcasterImpl.broadcastLobbyEvent(tenantCode, eventType, changedTicket)")
 class LobbyBroadcastUtcTest {

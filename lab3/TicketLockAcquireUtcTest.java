@@ -28,7 +28,7 @@ import static org.mockito.Mockito.when;
 /**
  * U59 – Lấy khóa phân tán cấp vé: chờ có hạn, lùi dần theo cấp số nhân có nhiễu (REQ-TICKET-01).
  * Mã được kiểm thử: com.nextturn.service.ticket.impl.TenantTicketSequenceGeneratorImpl#acquireTicketLock (repo NextTurn, branch main, commit c62c6f7).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U59.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U59.
  */
 @DisplayName("U59 - TenantTicketSequenceGeneratorImpl.acquireTicketLock(tenantCode, serviceId, workDate)")
 class TicketLockAcquireUtcTest {

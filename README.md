@@ -1,4 +1,4 @@
-# NextTurn - AutomationTest
+# 03_NextTurn_AutomationTest
 
 Bộ test tự động cho NextTurn – backend (branch `main`, commit `c62c6f7`, Java 25, Spring Boot 4.1.1) và frontend (commit `1c7035c`, Next.js 16).
 
@@ -9,7 +9,7 @@ Bộ test tự động cho NextTurn – backend (branch `main`, commit `c62c6f7`
 | `lab4/` | Lab 4 – System Test | JUnit 5 + MockMvc + Testcontainers (MySQL 8.4, Valkey 8) | 286 ca hộp đen F01–F12 chạy ở mức API |
 | `lab4-frontend/` | Lab 4 – System Test | Playwright (Chromium) | 195 ca hộp đen F01–F12 chạy trên giao diện thật, backend giả lập |
 
-Bảng Unit Test Case nằm trong "NextTurn - WhiteBoxTest.xlsx", ca hộp đen trong "NextTurn - BlackBoxTest.xlsx", lỗi trong "NextTurn - BugReport.xlsx", "NextTurn - UnitTestDefectLog.xls" và "NextTurn - SystemTestDefectLog.xls".
+Bảng Unit Test Case nằm trong "02_NextTurn_WhiteBoxTest.xlsx", ca hộp đen trong "01_NextTurn_BlackBoxTest.xlsx", lỗi trong "04c_NextTurn_BugReport.xlsx", "04a_NextTurn_UnitTestDefectLog.xls" và "04b_NextTurn_SystemTestDefectLog.xls".
 
 ## Chạy nhanh
 

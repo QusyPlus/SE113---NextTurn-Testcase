@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U02 – Cập nhật thông tin hành chính và hạn ngạch vận hành của tổ chức (REQ-TNT-02).
  * Mã được kiểm thử: com.nextturn.service.tenant.impl.TenantServiceImpl#updateTenant (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U02.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U02.
  */
 @DisplayName("U02 - TenantServiceImpl.updateTenant(tenantIdentifier, request)")
 class TenantQuotaUpdateUtcTest {

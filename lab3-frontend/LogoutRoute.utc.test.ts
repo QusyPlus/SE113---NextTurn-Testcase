@@ -3,7 +3,7 @@
  * U63 – BFF đăng xuất và kết thúc phiên làm việc (REQ-AUTH-09).
  * Mã được kiểm thử: src/app/api/auth/logout/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 8ee67f2).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U63.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U63.
  * Cookie yêu cầu được giả lập qua jest.mock('next/headers'); backend qua jest.spyOn(global.fetch).
  */
 import { POST } from '@/app/api/auth/logout/route';

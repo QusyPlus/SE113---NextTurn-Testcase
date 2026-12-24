@@ -27,7 +27,7 @@ import static org.mockito.Mockito.verify;
 /**
  * U27 – Kiểm tra phiên giữ chỗ (holding_session_token, TTL 10 phút) trước khi xác nhận đặt hẹn (REQ-APT-02, REQ-APT-03).
  * Mã được kiểm thử: com.nextturn.service.appointment.impl.TenantAppointmentValidatorImpl#validateHoldingSession (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U27.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U27.
  */
 @DisplayName("U27 - TenantAppointmentValidatorImpl.validateHoldingSession(slot, providedHoldingToken, now)")
 class AppointmentHoldingSessionUtcTest {

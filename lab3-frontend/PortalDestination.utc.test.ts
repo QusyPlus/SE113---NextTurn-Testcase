@@ -2,7 +2,7 @@
  * U60 – Xác định cổng làm việc theo vai trò và mã cơ sở (REQ-AUTH-03).
  * Mã được kiểm thử: src/features/auth/auth-session.schema.ts#computePortalDestination
  * (repo NextTurn frontend, branch main, commit 8ee67f2).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U60.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U60.
  * Cách chạy: chép vào <frontend>/src/__lab3__/ rồi `npx jest src/__lab3__`.
  */
 import { computePortalDestination } from '@/features/auth/auth-session.schema';

@@ -39,7 +39,7 @@ import static org.mockito.Mockito.when;
  * (WARNING khi C_ticket ≥ 85% hoặc C_staff ≥ 90%, CRITICAL khi C_ticket ≥ 100%) (REQ-DASHBOARD-06).
  * Mã được kiểm thử: com.nextturn.service.dashboard.impl.PlatformDashboardServiceImpl#getTenantQuotaMonitoring
  * (kèm evaluateAlertLevel, matchesQuotaFilter) (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U58.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F11 Dashboard, bảng U58.
  */
 @DisplayName("U58 - PlatformDashboardServiceImpl.getTenantQuotaMonitoring(filter)")
 class DashboardQuotaMonitoringUtcTest {

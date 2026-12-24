@@ -2,7 +2,7 @@
  * U86 – Kiểm tra bộ lọc báo cáo phân tích (REQ-DASHBOARD-02, REQ-DASHBOARD-04, UI-04).
  * Mã được kiểm thử: src/features/tenant-admin/overview/overview-model.ts#parseAnalyticsQuery
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U86.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U86.
  * Hàm thuần, không cần giả lập.
  */
 import { parseAnalyticsQuery } from '@/features/tenant-admin/overview/overview-model';

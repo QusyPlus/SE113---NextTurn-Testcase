@@ -35,7 +35,7 @@ import static org.mockito.Mockito.when;
 /**
  * U48 – Cảnh báo khách sắp đến lượt gọi số (ngưỡng ≤ 2 người phía trước hoặc chờ dự kiến &lt; 5 phút) (REQ-NOTI-02).
  * Mã được kiểm thử: com.nextturn.service.notification.impl.TenantQueueAlertServiceImpl#processWaitingTurnAlerts (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U48.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U48.
  */
 @DisplayName("U48 - TenantQueueAlertServiceImpl.processWaitingTurnAlerts(serviceId, workDate)")
 class NotificationQueueAlertUtcTest {

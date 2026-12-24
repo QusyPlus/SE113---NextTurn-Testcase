@@ -40,7 +40,7 @@ import static org.mockito.Mockito.when;
  * Lab 4 – Thực thi test hộp đen F12 Xác thực (REQ-AUTH-01 … REQ-AUTH-09) ở mức API trên hệ thống thật.
  * Repo NextTurn (backend), branch main, commit 5a9c615; MySQL 8.4 + Valkey 8.0 (Testcontainers).
  * Keycloak giả lập (KeycloakTokenService, JwtDecoder là mock) nên các ca đăng nhập bằng mật khẩu / SSO / khóa tài khoản
- * không thực thi ở mức này. Nguồn ca kiểm thử: "NextTurn - BlackBoxTest.xlsx", sheet F12. Mỗi phương thức ứng với một ca F12-xxx.
+ * không thực thi ở mức này. Nguồn ca kiểm thử: "01_NextTurn_BlackBoxTest.xlsx", sheet F12. Mỗi phương thức ứng với một ca F12-xxx.
  */
 @DisplayName("F12 - Xác thực (System Test, mức API)")
 class F12AuthSystemTest extends Lab4SystemTestSupport {

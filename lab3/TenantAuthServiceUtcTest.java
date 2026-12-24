@@ -29,7 +29,7 @@ import static org.mockito.Mockito.when;
 /**
  * U20 – Nhận diện cơ sở theo mã và tạo đường dẫn đăng nhập nhân sự (REQ-AUTH-01).
  * Mã được kiểm thử: com.nextturn.service.auth.impl.TenantAuthServiceImpl#authenticateTenant (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U20.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U20.
  */
 @DisplayName("U20 - TenantAuthServiceImpl.authenticateTenant(request)")
 class TenantAuthServiceUtcTest {

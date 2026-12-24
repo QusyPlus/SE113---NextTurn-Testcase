@@ -52,7 +52,7 @@ import static org.mockito.Mockito.when;
 /**
  * U13 – Phân công dịch vụ cho nhân viên (REQ-STAFF-02).
  * Mã được kiểm thử: com.nextturn.service.staff.impl.TenantStaffAssignmentServiceImpl#assignServices (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U13.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U13.
  */
 @DisplayName("U13 - TenantStaffAssignmentServiceImpl.assignServices(staffId, request)")
 class StaffAssignServicesUtcTest {

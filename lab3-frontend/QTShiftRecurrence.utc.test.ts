@@ -3,7 +3,7 @@
  * U80 – Xác định các ngày của ca làm việc lặp lại (REQ-CAL-01).
  * Mã được kiểm thử: src/features/tenant-admin/schedule/schedule.schema.ts#resolveRecurrenceDates
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U80.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U80.
  * 28/12/2026 là thứ Hai.
  */
 import { resolveRecurrenceDates } from '@/features/tenant-admin/schedule/schedule.schema';

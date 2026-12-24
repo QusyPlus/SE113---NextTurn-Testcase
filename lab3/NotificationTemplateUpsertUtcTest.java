@@ -33,7 +33,7 @@ import static org.mockito.Mockito.when;
 /**
  * U49 – Tùy biến (tạo mới / cập nhật) mẫu bản tin thông báo của cơ sở (REQ-NOTI-04).
  * Mã được kiểm thử: com.nextturn.service.notification.impl.TenantNotificationTemplateServiceImpl#upsertTemplate (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U49.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F09 Thông báo, bảng U49.
  */
 @DisplayName("U49 - TenantNotificationTemplateServiceImpl.upsertTemplate(templateCode, request)")
 class NotificationTemplateUpsertUtcTest {

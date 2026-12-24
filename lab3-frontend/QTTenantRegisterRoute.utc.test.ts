@@ -3,7 +3,7 @@
  * U78 – BFF đăng ký cơ sở mới từ phía người dùng (REQ-TNT-05, ràng buộc theo REQ-TNT-01).
  * Mã được kiểm thử: src/app/api/register/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U78.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U78.
  * Backend được giả lập bằng jest.spyOn(global.fetch).
  */
 import { POST } from '@/app/api/register/route';

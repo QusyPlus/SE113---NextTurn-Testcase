@@ -62,7 +62,7 @@ import static org.mockito.Mockito.when;
 /**
  * U30 – Cấp phát phiếu số thứ tự điện tử (vãng lai / cuộc hẹn) dưới khóa phân tán (REQ-TICKET-01).
  * Mã được kiểm thử: com.nextturn.service.ticket.impl.TenantTicketServiceImpl#issueTicket (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U30.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U30.
  */
 @DisplayName("U30 - TenantTicketServiceImpl.issueTicket(request)")
 class TicketIssueUtcTest {

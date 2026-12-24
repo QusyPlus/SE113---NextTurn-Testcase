@@ -2,7 +2,7 @@
  * U87 – Sắp bảng xếp hạng hiệu suất nhân sự trên giao diện (REQ-DASHBOARD-03; liên quan DF-DASH-01).
  * Mã được kiểm thử: src/features/tenant-admin/analytics/analytics-model.ts#sortStaffLeaderboard
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U87.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U87.
  * Hàm thuần, không cần giả lập.
  */
 import { sortStaffLeaderboard } from '@/features/tenant-admin/analytics/analytics-model';

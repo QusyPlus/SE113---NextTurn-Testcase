@@ -3,7 +3,7 @@
  * U62 – BFF đổi mã xác thực / làm mới phiên và ghi cookie httpOnly (REQ-AUTH-03).
  * Mã được kiểm thử: src/lib/bff/auth-token-proxy.ts#proxyAuthTokenExchange
  * (repo NextTurn frontend, branch main, commit 8ee67f2).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U62.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U62.
  * Backend được giả lập bằng jest.spyOn(global.fetch).
  */
 import { proxyAuthTokenExchange, type ProxyAuthTokenOptions } from '@/lib/bff/auth-token-proxy';

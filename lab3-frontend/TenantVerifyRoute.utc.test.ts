@@ -3,7 +3,7 @@
  * U61 – BFF kiểm tra mã cơ sở và lấy đường dẫn đăng nhập (REQ-AUTH-01).
  * Mã được kiểm thử: src/app/api/auth/tenant/verify/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U61.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U61.
  * Backend được giả lập bằng jest.spyOn(global.fetch).
  */
 import { POST } from '@/app/api/auth/tenant/verify/route';

@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U24 – Xác nhận thông tin và khởi tạo cuộc hẹn (REQ-APT-03).
  * Mã được kiểm thử: com.nextturn.service.appointment.impl.TenantAppointmentServiceImpl#createAppointment (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U24.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U24.
  */
 @DisplayName("U24 - TenantAppointmentServiceImpl.createAppointment(request, authenticatedUserId)")
 class AppointmentCreateUtcTest {

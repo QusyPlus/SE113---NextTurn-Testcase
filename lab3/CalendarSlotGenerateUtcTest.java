@@ -71,7 +71,7 @@ import static org.mockito.Mockito.when;
 /**
  * U15 – Phân rã ca trực thành các khung giờ và tính hạn ngạch (capacity) (REQ-CAL-02).
  * Mã được kiểm thử: com.nextturn.service.calendar.impl.TenantTimeSlotGeneratorServiceImpl#generateTimeSlotsForShift (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U15.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U15.
  */
 @DisplayName("U15 - TenantTimeSlotGeneratorServiceImpl.generateTimeSlotsForShift(shift)")
 class CalendarSlotGenerateUtcTest {

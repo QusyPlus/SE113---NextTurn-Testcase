@@ -2,7 +2,7 @@
  * U74 – Quyết định phát chuông gọi số trên màn hình sảnh (UI-03, REQ-NOTI-03).
  * Mã được kiểm thử: src/features/lobby/lobby-chime.ts#LobbyChimeController.handleStreamEvent
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U74.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U74.
  * Web Audio và đồng hồ được giả lập qua options của lớp.
  */
 import { LobbyChimeController, type WebAudioContextLike } from '@/features/lobby/lobby-chime';

@@ -3,7 +3,7 @@
  * U77 – BFF phê duyệt hồ sơ và áp dụng hạn ngạch chuẩn (REQ-TNT-06, REQ-TNT-02).
  * Mã được kiểm thử: src/app/api/admin/tenants/[tenantId]/approve/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U77.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U77.
  * Cookie phiên giả lập qua jest.mock('next/headers'); backend qua jest.spyOn(global.fetch).
  */
 import { POST } from '@/app/api/admin/tenants/[tenantId]/approve/route';

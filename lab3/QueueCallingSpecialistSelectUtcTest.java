@@ -28,7 +28,7 @@ import static org.mockito.Mockito.when;
  * U42 – Chọn / kiểm tra chuyên viên phục vụ theo ca trực, hạn ngạch Cmax = 1 và cân bằng tải (REQ-QC-01, REQ-QC-02).
  * Mã được kiểm thử: com.nextturn.service.queue.impl.TenantSpecialistDispatchServiceImpl#selectOrValidateSpecialist
  * (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U42.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U42.
  */
 @DisplayName("U42 - TenantSpecialistDispatchServiceImpl.selectOrValidateSpecialist(serviceId, requestedProviderId, workDate, currentTime)")
 class QueueCallingSpecialistSelectUtcTest {

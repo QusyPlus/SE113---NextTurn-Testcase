@@ -3,7 +3,7 @@
  * U85 – BFF cập nhật mẫu thông báo của cơ sở (REQ-NOTI-04).
  * Mã được kiểm thử: src/app/api/tenant/notifications/templates/[templateCode]/route.ts#PUT
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U85.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U85.
  * Cookie phiên giả lập qua jest.mock('next/headers'); backend giả lập qua jest.spyOn(global.fetch):
  * lần gọi 1 = GET danh sách mẫu, lần gọi 2 = PUT mẫu.
  */

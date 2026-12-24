@@ -37,7 +37,7 @@ import static org.mockito.Mockito.when;
 /**
  * Lab 4 – Thực thi test hộp đen F01 Tổ chức (REQ-TNT-01 … REQ-TNT-06) ở mức API trên hệ thống thật.
  * Repo NextTurn (backend), branch main, commit 5a9c615; MySQL 8.4 + Valkey 8.0 (Testcontainers), Keycloak giả lập.
- * Nguồn ca kiểm thử: "NextTurn - BlackBoxTest.xlsx", sheet F01. Mỗi phương thức ứng với một ca F01-xxx.
+ * Nguồn ca kiểm thử: "01_NextTurn_BlackBoxTest.xlsx", sheet F01. Mỗi phương thức ứng với một ca F01-xxx.
  */
 @DisplayName("F01 - Tổ chức (System Test, mức API)")
 class F01TenantSystemTest extends Lab4SystemTestSupport {

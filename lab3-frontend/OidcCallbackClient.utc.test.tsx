@@ -2,7 +2,7 @@
  * U64 – Trang callback OIDC: đổi mã xác thực và điều hướng theo vai trò (REQ-AUTH-03, REQ-AUTH-09).
  * Mã được kiểm thử: src/features/auth/oidc-callback-client.tsx#OidcCallbackClient
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U64.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Frontend, bảng U64.
  * next/navigation được giả lập; BFF /api/auth/token và /api/auth/logout qua jest.spyOn(global.fetch).
  */
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';

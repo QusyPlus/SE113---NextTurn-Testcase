@@ -59,7 +59,7 @@ import static org.mockito.Mockito.when;
 /**
  * U38 – Nhân viên quầy bấm gọi số tiếp theo theo điểm ưu tiên động (REQ-QC-01).
  * Mã được kiểm thử: com.nextturn.service.queue.impl.TenantQueueCallingServiceImpl#callNextTicket (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U38.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U38.
  */
 @DisplayName("U38 - TenantQueueCallingServiceImpl.callNextTicket(request, caller)")
 class QueueCallingCallNextUtcTest {

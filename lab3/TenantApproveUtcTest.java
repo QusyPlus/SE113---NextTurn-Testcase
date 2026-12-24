@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U05 – Phê duyệt hồ sơ đăng ký tổ chức (REQ-TNT-06).
  * Mã được kiểm thử: com.nextturn.service.tenant.impl.TenantLifecycleServiceImpl#approveTenantRegistration (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U05.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U05.
  */
 @DisplayName("U05 - TenantLifecycleServiceImpl.approveTenantRegistration(tenant)")
 class TenantApproveUtcTest {

@@ -48,7 +48,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
  * Lab 4 – Thực thi test case hộp đen F04 "Đặt lịch hẹn trực tuyến" (REQ-APT-01 … REQ-APT-05) ở mức API
  * trên hệ thống thật: Spring Boot đầy đủ + MySQL 8.4 + Valkey 8.0 (Testcontainers).
  * Mã được kiểm thử: repo NextTurn, branch main, commit 5a9c615.
- * Mỗi phương thức ứng với một test case trong "NextTurn - BlackBoxTest.xlsx", sheet F04.
+ * Mỗi phương thức ứng với một test case trong "01_NextTurn_BlackBoxTest.xlsx", sheet F04.
  * Dữ liệu nền: cơ sở "clinic-alpha" (ACTIVE), dịch vụ "Khám Nội Tổng Quát"; chính sách đặt hẹn
  * min_lead_time_hours = 2, max_advance_booking_days = 30, cancellation_deadline_hours = 2; ngày D = hôm nay + 3.
  */

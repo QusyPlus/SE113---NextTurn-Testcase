@@ -3,7 +3,7 @@
  * U76 – Kiểm tra hợp lệ hạn ngạch tổ chức (REQ-TNT-02, UI-05).
  * Mã được kiểm thử: src/features/platform/quota-preset.ts#validateQuotaInputs
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U76.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U76.
  */
 import { validateQuotaInputs } from '@/features/platform/quota-preset';
 

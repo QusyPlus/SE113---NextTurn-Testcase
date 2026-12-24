@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
  * U39 – Tiếp nhận khách tại quầy và chuyển giao chuyên viên phục vụ (CALLING → SERVING) (REQ-QC-02).
  * Mã được kiểm thử: com.nextturn.service.queue.impl.TenantQueueCallingServiceImpl#serveTicket (kèm hàm riêng selectSpecialistForServe)
  * (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U39.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U39.
  */
 @DisplayName("U39 - TenantQueueCallingServiceImpl.serveTicket(ticketId, request, caller)")
 class QueueCallingServeUtcTest {

@@ -3,7 +3,7 @@
  * U73 – BFF check-in lịch hẹn qua QR điểm tiếp đón (REQ-CHECK-IN-01).
  * Mã được kiểm thử: src/app/api/public/[tenantSlug]/check-in/appointment/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U73.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U73.
  * Phản hồi lỗi của backend được dựng đúng dạng thật: BaseResponse.error(status, message, errorCode), không có data
  * (backend c62c6f7, TenantTicketValidatorImpl + GlobalExceptionHandler).
  */

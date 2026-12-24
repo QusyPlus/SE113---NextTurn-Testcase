@@ -55,7 +55,7 @@ import static org.mockito.Mockito.when;
 /**
  * U41 – Đánh dấu khách vắng mặt tại quầy (CALLING → NO_SHOW) sau ≥ 3 lần gọi lại hoặc quá 3 phút (REQ-QC-04).
  * Mã được kiểm thử: com.nextturn.service.queue.impl.TenantQueueCallingServiceImpl#markNoShow (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U41.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F07 Gọi số, bảng U41.
  */
 @DisplayName("U41 - TenantQueueCallingServiceImpl.markNoShow(ticketId, request, caller)")
 class QueueCallingNoShowUtcTest {

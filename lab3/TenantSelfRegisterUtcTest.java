@@ -58,7 +58,7 @@ import static org.mockito.Mockito.when;
 /**
  * U04 – Đăng ký tổ chức từ phía người dùng (chờ phê duyệt) (REQ-TNT-05).
  * Mã được kiểm thử: com.nextturn.service.tenant.impl.TenantProvisioningServiceImpl#registerTenant (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U04.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F01 Tổ chức, bảng U04.
  */
 @DisplayName("U04 - TenantProvisioningServiceImpl.registerTenant(request)")
 class TenantSelfRegisterUtcTest {

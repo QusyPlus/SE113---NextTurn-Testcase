@@ -2,7 +2,7 @@
  * U82 – Nhận diện phím tắt điều phối tại quầy (UI-02, REQ-QC-01, REQ-QC-02, REQ-QC-04).
  * Mã được kiểm thử: src/features/counter/counter-keyboard-shortcuts.ts#resolveCounterShortcut
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U82.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet "FE Quầy - Báo cáo", bảng U82.
  * Hàm thuần; phần tử đích dựng bằng jsdom.
  */
 import { resolveCounterShortcut } from '@/features/counter/counter-keyboard-shortcuts';

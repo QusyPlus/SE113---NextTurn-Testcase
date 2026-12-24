@@ -4,7 +4,7 @@
  * Mã được kiểm thử: src/app/api/tenant/calendar/shifts/route.ts#POST, kèm createShiftSchema và
  * CALENDAR_DOMAIN_ERROR_MESSAGES (src/features/tenant-admin/schedule/schedule.schema.ts).
  * Repo NextTurn frontend, branch main, commit 1c7035c.
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U81.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Quản trị, bảng U81.
  * Mã lỗi và câu thông báo backend chép nguyên văn từ CalendarErrorCode.java và
  * TenantCalendarValidatorImpl.java (repo backend, commit c62c6f7).
  */

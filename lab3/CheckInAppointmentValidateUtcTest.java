@@ -35,7 +35,7 @@ import static org.mockito.Mockito.when;
 /**
  * U34 – Xác thực cuộc hẹn khi check-in bằng mã QR: trạng thái, ngày hẹn và cửa sổ [−15', +10'] (REQ-CHECK-IN-01).
  * Mã được kiểm thử: com.nextturn.service.ticket.impl.TenantTicketValidatorImpl#validateAppointmentForCheckIn (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U34.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F06 Check-in, bảng U34.
  * Ghi chú: cửa sổ thời gian dùng LocalDateTime.now() (không dùng Clock được tiêm) nên giờ hẹn được dựng tương đối so với giờ thực.
  */
 @DisplayName("U34 - TenantTicketValidatorImpl.validateAppointmentForCheckIn(request, today)")

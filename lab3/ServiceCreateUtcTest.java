@@ -43,7 +43,7 @@ import static org.mockito.Mockito.when;
 /**
  * U07 – Khởi tạo dịch vụ mới và sinh mã SVC-xxxx (REQ-SVC-01).
  * Mã được kiểm thử: com.nextturn.service.service.impl.TenantServiceServiceImpl#createService (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U07.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F02 Dịch vụ - Nhân sự, bảng U07.
  */
 @DisplayName("U07 - TenantServiceServiceImpl.createService(request)")
 class ServiceCreateUtcTest {

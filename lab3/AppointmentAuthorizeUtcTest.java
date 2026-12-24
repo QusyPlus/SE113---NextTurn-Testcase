@@ -26,7 +26,7 @@ import static org.mockito.Mockito.when;
 /**
  * U28 – Xác định và kiểm tra quyền thao tác trên cuộc hẹn (mã cuộc hẹn + SĐT, hoặc chủ tài khoản, hoặc nhân viên) (REQ-APT-04, REQ-APT-05).
  * Mã được kiểm thử: com.nextturn.service.appointment.impl.TenantAppointmentValidatorImpl#resolveAndAuthorizeAppointment (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U28.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F04 Đặt lịch hẹn, bảng U28.
  */
 @DisplayName("U28 - TenantAppointmentValidatorImpl.resolveAndAuthorizeAppointment(appointmentIdentifier, customerPhone, authenticatedUserId, isAdminOrStaff)")
 class AppointmentAuthorizeUtcTest {

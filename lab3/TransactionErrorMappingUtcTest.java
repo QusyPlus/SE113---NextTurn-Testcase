@@ -22,7 +22,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  * U66 – Đổi lỗi mở giao dịch thành mã lỗi nghiệp vụ nằm trong chuỗi nguyên nhân (REQ-AUTH-01: mã cơ sở không tồn tại → 404).
  * Mã được kiểm thử: com.nextturn.exception.GlobalExceptionHandler#handleTransactionException (repo NextTurn, branch main, commit c62c6f7).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U66.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U66.
  */
 @DisplayName("U66 - GlobalExceptionHandler.handleTransactionException(ex, request, response)")
 class TransactionErrorMappingUtcTest {

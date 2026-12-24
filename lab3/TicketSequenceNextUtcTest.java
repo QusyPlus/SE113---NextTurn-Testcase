@@ -26,7 +26,7 @@ import static org.mockito.Mockito.when;
 /**
  * U31 – Sinh số thứ tự nguyên tử theo dịch vụ/ngày bằng Lua INCR trên Valkey, dự phòng MySQL (REQ-TICKET-01).
  * Mã được kiểm thử: com.nextturn.service.ticket.impl.TenantTicketSequenceGeneratorImpl#nextTicketNumber (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U31.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F05 Hàng đợi - Vé, bảng U31.
  */
 @DisplayName("U31 - TenantTicketSequenceGeneratorImpl.nextTicketNumber(tenantCode, service, workDate)")
 class TicketSequenceNextUtcTest {

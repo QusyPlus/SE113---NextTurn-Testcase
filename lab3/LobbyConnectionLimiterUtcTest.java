@@ -22,7 +22,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * U44 – Cấp một suất kết nối SSE cho tổ chức, giới hạn theo tổ chức và toàn hệ thống (HTTP 429 khi vượt) (UI-03, REQ-TICKET-03).
  * Mã được kiểm thử: com.nextturn.infrastructure.sse.TenantSseConnectionLimiter#acquireTenantSlot (kèm releaseTenantSlot)
  * (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F08 Màn hình sảnh, bảng U44.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F08 Màn hình sảnh, bảng U44.
  */
 @DisplayName("U44 - TenantSseConnectionLimiter.acquireTenantSlot(tenantCode)")
 class LobbyConnectionLimiterUtcTest {

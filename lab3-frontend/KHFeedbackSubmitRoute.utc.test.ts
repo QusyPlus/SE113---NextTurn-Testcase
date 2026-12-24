@@ -3,7 +3,7 @@
  * U75 – BFF gửi đánh giá dịch vụ (REQ-FEEDBACK-02).
  * Mã được kiểm thử: src/app/api/public/[tenantSlug]/feedback/[token]/route.ts#POST
  * (repo NextTurn frontend, branch main, commit 1c7035c).
- * Mỗi `it` ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U75.
+ * Mỗi `it` ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet FE Khách hàng, bảng U75.
  * Backend được giả lập bằng jest.spyOn(global.fetch).
  */
 import { POST } from '@/app/api/public/[tenantSlug]/feedback/[token]/route';

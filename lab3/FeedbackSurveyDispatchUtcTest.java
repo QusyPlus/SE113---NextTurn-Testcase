@@ -45,7 +45,7 @@ import static org.mockito.Mockito.when;
 /**
  * U50 – Gửi đường dẫn khảo sát đánh giá kèm feedback_token sau khi lượt phục vụ hoàn tất (REQ-FEEDBACK-01).
  * Mã được kiểm thử: com.nextturn.service.feedback.impl.TenantFeedbackServiceImpl#dispatchFeedbackSurvey (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U50.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F10 Đánh giá, bảng U50.
  */
 @DisplayName("U50 - TenantFeedbackServiceImpl.dispatchFeedbackSurvey(tenantCode, ticket)")
 class FeedbackSurveyDispatchUtcTest {

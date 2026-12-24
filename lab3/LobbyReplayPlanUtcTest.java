@@ -22,7 +22,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * (COLD_START / REPLAY_GAP / SERVER_RESTART / CHANNEL_EVICTED) cho màn hình sảnh (UI-03, REQ-TICKET-03).
  * Mã được kiểm thử: com.nextturn.infrastructure.sse.SseEventReplayBuffer#planSubscription (kèm ChannelBuffer.planReplay, parseCursor)
  * (repo NextTurn, branch main, commit 5a9c615).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F08 Màn hình sảnh, bảng U43.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F08 Màn hình sảnh, bảng U43.
  */
 @DisplayName("U43 - SseEventReplayBuffer.planSubscription(channelKey, rawCursor)")
 class LobbyReplayPlanUtcTest {

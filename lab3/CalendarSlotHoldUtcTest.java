@@ -72,7 +72,7 @@ import static org.mockito.Mockito.when;
 /**
  * U16 – Giữ chỗ tạm thời một khung giờ (khóa phân tán Valkey + khóa dòng MySQL) (REQ-CAL-03).
  * Mã được kiểm thử: com.nextturn.service.calendar.impl.TenantTimeSlotHoldingServiceImpl#holdSlot (repo NextTurn, branch main, commit 01ea0f6; cập nhật cho commit 5a9c615: khóa phân tán dùng mã chủ sở hữu ngẫu nhiên và nhả khóa bằng Lua).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U16.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U16.
  */
 @DisplayName("U16 - TenantTimeSlotHoldingServiceImpl.holdSlot(slotId, holdingMinutes)")
 class CalendarSlotHoldUtcTest {

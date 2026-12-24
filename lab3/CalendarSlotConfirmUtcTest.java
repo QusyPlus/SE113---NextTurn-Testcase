@@ -71,7 +71,7 @@ import static org.mockito.Mockito.when;
 /**
  * U17 – Xác nhận đặt chỗ trên khung giờ đang giữ (REQ-CAL-03).
  * Mã được kiểm thử: com.nextturn.service.calendar.impl.TenantTimeSlotHoldingServiceImpl#confirmSlot (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U17.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F03 Ca trực - Khung giờ, bảng U17.
  */
 @DisplayName("U17 - TenantTimeSlotHoldingServiceImpl.confirmSlot(slotId, holdingToken)")
 class CalendarSlotConfirmUtcTest {

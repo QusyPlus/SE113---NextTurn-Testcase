@@ -31,7 +31,7 @@ import static org.mockito.Mockito.when;
 /**
  * U22 – Cấp mã OTP: thời gian chờ 60 giây, giới hạn 5 lần/24 giờ (REQ-AUTH-06).
  * Mã được kiểm thử: com.nextturn.service.auth.impl.OtpServiceImpl#generateAndSendOtp (repo NextTurn, branch main, commit 01ea0f6).
- * Mỗi phương thức ứng với một Unit Test Case trong "NextTurn - WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U22.
+ * Mỗi phương thức ứng với một Unit Test Case trong "02_NextTurn_WhiteBoxTest.xlsx", sheet F12 Xác thực, bảng U22.
  */
 @DisplayName("U22 - OtpServiceImpl.generateAndSendOtp(contact, isExistingUser)")
 class OtpServiceSendOtpUtcTest {
