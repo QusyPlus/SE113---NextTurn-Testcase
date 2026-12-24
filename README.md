@@ -1,52 +1,49 @@
 # NextTurn - AutomationTest
 
-Bộ test tự động (**JUnit 5 + Mockito**) cho luồng xác thực và quản lý nhân sự của backend NextTurn, branch `auth-module` (Java 25, Spring Boot 4.1.1). Gồm 111 test: 101 Unit Test Case thiết kế bằng kỹ thuật hộp trắng cho 7 hàm, cộng 10 test kiểm tra quy tắc mã cơ sở.
+Bộ test tự động cho NextTurn – backend (branch `main`, commit `c62c6f7`, Java 25, Spring Boot 4.1.1) và frontend (commit `1c7035c`, Next.js 16).
+
+| Thư mục | Lab | Công cụ | Nội dung |
+|---|---|---|---|
+| `lab3/` | Lab 3 | JUnit 5 + Mockito | 945 test: 935 Unit Test Case của 60 hàm backend + 10 test quy tắc mã cơ sở |
+| `lab3-frontend/` | Lab 3 | Jest (jsdom / node) | 413 Unit Test Case của 24 hàm frontend |
+| `lab4/` | Lab 4 – System Test | JUnit 5 + MockMvc + Testcontainers (MySQL 8.4, Valkey 8) | 286 ca hộp đen F01–F12 chạy ở mức API |
+| `lab4-frontend/` | Lab 4 – System Test | Playwright (Chromium) | 195 ca hộp đen F01–F12 chạy trên giao diện thật, backend giả lập |
+
+Bảng Unit Test Case nằm trong "NextTurn - WhiteBoxTest.xlsx", ca hộp đen trong "NextTurn - BlackBoxTest.xlsx", lỗi trong "NextTurn - BugReport.xlsx", "NextTurn - UnitTestDefectLog.xls" và "NextTurn - SystemTestDefectLog.xls".
 
 ## Chạy nhanh
 
-Cần **JDK 25** và mã nguồn **backend NextTurn (branch `auth-module`)** đặt cạnh thư mục này:
-
-```
-<thư mục bất kỳ>/
-├── backend/
-└── nextturn-automation-test/   (repo này)
-```
-
-Windows:
+Cần **JDK 25** và mã nguồn **backend NextTurn (branch `main`)** đặt cạnh thư mục này (hoặc chỉ đường dẫn bằng `-BackendDir` / `--backend`).
 
 ```powershell
-.\run-tests.ps1
+.\run-tests.ps1               # Lab 3 (không cần Docker)
+.\run-tests.ps1 -Suite lab4   # Lab 4 – cần Docker Desktop đang chạy, mất khoảng 2–3 giờ
+.\run-tests.ps1 -Suite all    # cả hai
 ```
 
-macOS / Linux / Git Bash:
+macOS / Linux / Git Bash: `./run-tests.sh`, `./run-tests.sh --suite lab4`, `./run-tests.sh --suite all`.
 
-```bash
-./run-tests.sh
-```
+Script chép tạm `lab3` / `lab4` vào `backend/src/test/java/com/nextturn/`, chạy `mvnw`, lấy báo cáo Surefire về `results/` rồi xóa bản chép. Frontend chạy tay: xem `docs/HUONG-DAN.md`, mục 9.
 
-Script chép tạm test vào backend, chạy `mvnw test`, lưu báo cáo vào `results/` rồi xóa bản chép, nên backend không bị thay đổi. Backend nằm chỗ khác thì thêm `-BackendDir <đường dẫn>` (Windows) hoặc `--backend <đường dẫn>`.
+## Kết quả ngày 24/12/2026
+
+| Bộ | Kết quả |
+|---|---|
+| Lab 3 backend (`lab3`) | 945 test: 915 Passed, 30 Failed |
+| Lab 3 frontend (`lab3-frontend`) | 413 test: 404 Passed, 9 Failed |
+| Lab 4 backend (`lab4`) | 286 test: 248 Passed, 38 Failed |
+| Lab 4 frontend (`lab4-frontend`) | 195 test: 145 Passed, 50 Failed |
+
+Mọi test Failed là lỗi của mã nguồn mà bộ test bắt được (test viết theo hành vi mong đợi), không phải lỗi của test. Bảng chi tiết theo lớp: `docs/HUONG-DAN.md`, mục 7.
 
 ## Cấu trúc
 
 ```
-├── run-tests.ps1          script cho Windows
-├── run-tests.sh           script cho macOS / Linux / Git Bash
-├── src/test/java/com/nextturn/lab3/   8 lớp test
-├── docs/HUONG-DAN.md      hướng dẫn chi tiết, chạy bằng IDE, lỗi thường gặp
-└── results/               báo cáo sinh ra sau khi chạy (không đưa lên repo)
+├── lab3/              61 lớp JUnit (Lab 3)
+├── lab3-frontend/     24 tệp Jest (Lab 3, frontend)
+├── lab4/              12 lớp System Test + Lab4SystemTestSupport (Lab 4)
+├── lab4-frontend/     14 tệp Playwright + khHarness.ts (Lab 4, frontend)
+├── run-tests.ps1 / run-tests.sh
+├── docs/HUONG-DAN.md  hướng dẫn chi tiết, kết quả mong đợi, lỗi thường gặp
+└── results/           báo cáo Surefire (TEST-*.xml, *.txt) và results/frontend (Jest, Playwright JSON)
 ```
-
-## Kết quả trên commit `6f9118b`
-
-| Lớp test | Hàm được test | Kết quả |
-|---|---|---|
-| `TenantAuthServiceUtcTest` | `TenantAuthService.authenticateTenant` (U10) | 11/11 Passed |
-| `OtpServiceVerifyOtpUtcTest` | `OtpService.verifyOtp` (U12) | 15/15 Passed |
-| `OtpServiceSendOtpUtcTest` | `OtpService.generateAndSendOtp` (U13) | 12/12 Passed |
-| `DomainWhitelistUtcTest` | `CustomerAuthService.isDomainWhitelisted` (U15) | 12/13 – UTCID11 Failed (DF-AUTH-02) |
-| `TenantStaffCreateUtcTest` | `TenantStaffService.createStaff` (U16) | 16/17 – UTCID17 Failed (DF-AUTH-07) |
-| `TenantStaffUpdateUtcTest` | `TenantStaffService.updateStaff` (U17) | 22/25 – UTCID10 (DF-AUTH-09), UTCID13 (DF-AUTH-06), UTCID25 (DF-AUTH-07) Failed |
-| `TenantStaffDeleteUtcTest` | `TenantStaffService.deleteStaff` (U18) | 7/8 – UTCID07 Failed (DF-AUTH-06) |
-| `TenantAuthRequestSrsConformanceTest` | Ràng buộc mã cơ sở của `TenantAuthRequest` (F12-004) | 6/10 – SRS05–SRS08 Failed (DF-AUTH-01) |
-
-10 test Failed là các lỗi của mã nguồn mà bộ test bắt được (5 lỗi, một lỗi có thể làm nhiều test đỏ), không phải lỗi của test. Xem giải thích từng lỗi trong `docs/HUONG-DAN.md`.
